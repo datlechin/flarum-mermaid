@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- Serve Mermaid from your own forum instead of jsDelivr. Diagrams now work where the CDN is blocked.
+- Pin Mermaid to 11.17.2. It used to be whichever 11.x release jsDelivr served that day.
+
 ## 1.1.0
 
 - Diagrams now use the font your forum uses for post text, so they match the writing around them. Nothing to configure.

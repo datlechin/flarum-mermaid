@@ -19,6 +19,8 @@ flowchart LR
 ```
 ````
 
+Mermaid ships with the extension and is served from your forum's own assets, not from a CDN. It is only downloaded on pages that have a diagram. Flarum's BBCode extension still loads highlight.js from jsDelivr for every code block, diagrams included.
+
 ## Settings
 
 Diagrams match your forum out of the box. They use the font your forum uses for post text, take their colours from your forum, and follow light and dark mode as the reader switches. Two settings change that:
